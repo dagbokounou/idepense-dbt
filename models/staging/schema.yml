@@ -1,0 +1,51 @@
+version: 2
+
+models:
+  - name: stg_categorie
+    description: "Catégories de dépenses nettoyées (une ligne par catégorie)."
+    columns:
+      - name: categorie
+        description: "Nom de la catégorie (Dépenses Fixes, Variables, Exceptionnelles)."
+        tests: [unique, not_null]
+
+  - name: stg_sous_categorie
+    description: "Sous-catégories de dépenses, rattachées à une catégorie existante."
+    columns:
+      - name: sous_categorie
+        description: "Nom de la sous-catégorie."
+        tests: [unique, not_null]
+      - name: categorie
+        description: "Catégorie de rattachement."
+        tests:
+          - relationships:
+              to: ref('stg_categorie')
+              field: categorie
+
+  - name: stg_depense
+    description: "Dépenses valides : dédoublonnées (technique et fonctionnel), date et montant convertis."
+    columns:
+      - name: numero_depense
+        description: "Identifiant de la dépense (D00001…)."
+        tests: [unique, not_null]
+      - name: date_depense
+        description: "Date de la dépense, convertie depuis le format Java de Talend."
+        tests: [not_null]
+      - name: categorie_depense
+        description: "Catégorie de la dépense."
+        tests:
+          - accepted_values:
+              values: ['Dépenses Fixes', 'Dépenses Variables', 'Dépenses Exceptionnelles']
+              config:
+                severity: warn
+      - name: sous_categorie_depense
+        description: "Sous-catégorie de la dépense."
+        tests:
+          - relationships:
+              to: ref('stg_sous_categorie')
+              field: sous_categorie
+      - name: montant_depense
+        description: "Montant en euros (2 décimales)."
+        tests: [not_null]
+
+  - name: stg_depense_rejected
+    description: "Dépenses rejetées, avec la date et la raison du rejet."

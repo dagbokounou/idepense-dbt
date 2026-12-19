@@ -1,0 +1,32 @@
+version: 2
+
+models:
+  - name: gold_fact_depense
+    description: "Table de faits : une ligne par dépense, avec les clés des dimensions et le montant."
+    columns:
+      - name: numero_depense
+        tests: [unique, not_null]
+      - name: id_dim_sous_categorie
+        tests:
+          - not_null
+          - relationships:
+              to: ref('gold_dim_sous_categorie')
+              field: id_dim_sous_categorie
+      - name: id_dim_description
+        tests:
+          - not_null
+          - relationships:
+              to: ref('gold_dim_description')
+              field: id_dim_description
+
+  - name: gold_dim_sous_categorie
+    description: "Dimension sous-catégorie (avec sa catégorie)."
+    columns:
+      - name: id_dim_sous_categorie
+        tests: [unique, not_null]
+
+  - name: gold_dim_description
+    description: "Dimension description de la dépense."
+    columns:
+      - name: id_dim_description
+        tests: [unique, not_null]

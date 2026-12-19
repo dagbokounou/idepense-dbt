@@ -1,0 +1,11 @@
+version: 2
+
+sources:
+  - name: ods
+    database: IDEPENSE
+    schema: ODS
+    tables:
+      - name: CATEGORIE_DEPENSE
+      - name: SOUS_CATEGORIE_DEPENSE
+      - name: DEPENSE
+      - name: DEPENSE_EXPORTEE

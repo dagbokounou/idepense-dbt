@@ -1,0 +1,164 @@
+{
+  "name": "iDepense sombre v2",
+  "dataColors": [
+    "#3B82F6",
+    "#A855F7",
+    "#F97316",
+    "#22C55E",
+    "#EC4899",
+    "#FBBF24",
+    "#14B8A6",
+    "#60A5FA",
+    "#94A3B8",
+    "#EF4444"
+  ],
+  "foreground": "#E5E7EB",
+  "foregroundNeutralSecondary": "#9CA3AF",
+  "foregroundNeutralTertiary": "#6B7280",
+  "background": "#161B22",
+  "backgroundLight": "#1F2630",
+  "backgroundNeutral": "#2A313C",
+  "tableAccent": "#3B82F6",
+  "good": "#22C55E",
+  "neutral": "#FBBF24",
+  "bad": "#F87171",
+  "textClasses": {
+    "title": {
+      "color": "#FFFFFF",
+      "fontSize": 14
+    },
+    "header": {
+      "color": "#F3F4F6",
+      "fontSize": 12
+    },
+    "callout": {
+      "color": "#F9FAFB",
+      "fontSize": 30
+    },
+    "label": {
+      "color": "#CBD5E1",
+      "fontSize": 10
+    }
+  },
+  "visualStyles": {
+    "*": {
+      "*": {
+        "background": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#161B22"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "border": [
+          {
+            "show": true,
+            "color": {
+              "solid": {
+                "color": "#2A313C"
+              }
+            },
+            "radius": 12
+          }
+        ],
+        "dropShadow": [
+          {
+            "show": false
+          }
+        ],
+        "title": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#F3F4F6"
+              }
+            }
+          }
+        ],
+        "subTitle": [
+          {
+            "fontColor": {
+              "solid": {
+                "color": "#9CA3AF"
+              }
+            }
+          }
+        ],
+        "categoryAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#9CA3AF"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A313C"
+              }
+            }
+          }
+        ],
+        "valueAxis": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#9CA3AF"
+              }
+            },
+            "gridlineColor": {
+              "solid": {
+                "color": "#2A313C"
+              }
+            }
+          }
+        ],
+        "legend": [
+          {
+            "labelColor": {
+              "solid": {
+                "color": "#D1D5DB"
+              }
+            }
+          }
+        ],
+        "labels": [
+          {
+            "color": {
+              "solid": {
+                "color": "#E5E7EB"
+              }
+            }
+          }
+        ]
+      }
+    },
+    "page": {
+      "*": {
+        "background": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0D1117"
+              }
+            },
+            "transparency": 0
+          }
+        ],
+        "outspace": [
+          {
+            "color": {
+              "solid": {
+                "color": "#0D1117"
+              }
+            },
+            "transparency": 0
+          }
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+name: 'idepense'
+version: '1.0.0'
+config-version: 2
+profile: 'idepense'
+
+model-paths: ["models"]
+seed-paths: ["seeds"]
+snapshot-paths: ["snapshots"]
+macro-paths: ["macros"]
+
+models:
+  idepense:
+    staging:
+      +materialized: view
+    silver:
+      +materialized: table
+      +schema: silver
+    gold:
+      +materialized: table
+      +schema: gold
