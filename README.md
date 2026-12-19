@@ -18,3 +18,5 @@ Aperçu : [docs/tableau_de_bord_idepense.pdf](docs/tableau_de_bord_idepense.pdf)
     dbt test
 
 Le fichier `profiles.yml` (connexion Snowflake) n'est pas versionné.
+
+![Aperçu du tableau de bord](docs/apercu.png)
